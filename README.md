@@ -46,4 +46,3 @@ Open `notebooks/forecasting_demo.ipynb` and run end‑to‑end experiments and p
 
 ## 🙌 Credits
 - Built on top of **GluonTS** by AWS Labs
-- Extended by **Bhanu Teja Giddaluru** for portfolio and interview demos
